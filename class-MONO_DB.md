@@ -1,4 +1,3 @@
-# class MONO_DB
 **MONO_DB** - is a static mono **core** class for communicating with the database.  
 Uses PDO.
 
