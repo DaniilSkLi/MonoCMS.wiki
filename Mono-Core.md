@@ -10,4 +10,4 @@ The kernel has several main files:
 * `init.php` is a file that initializes the kernel components.
 
 You can easily, if you need to expand its functionality, simply by writing and copying the necessary php files into the core.
-core.php will automatically connect them even from under the folders. 
+`core.php` will automatically connect them even from under the folders. 
